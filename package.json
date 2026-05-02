@@ -1,0 +1,23 @@
+{
+  "name": "bai-quality-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "sonarqube-scanner": "^4.3.6",
+    "supertest": "^7.2.2"
+  }
+}
